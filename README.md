@@ -1,7 +1,7 @@
 # Heyy !!!
 # I'm Ayushi.
 
-🔭 Currently Working As: Generative AI Developer
+🔭 Currently Working As: Generative AI Developer.
 
 🌱 Currently learning: Generative AI | Data Analysis
 
