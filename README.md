@@ -1,6 +1,18 @@
 # Heyyaa!!! I'm Ayushi.
-A developer by profession (and probably by obsession).<br>I'm a curious human with too many interests and not enough hours in a day.<br>> Building things with AI and turning random ideas into projects.<br>> Into music, dance, art, and pretty much anything creative.<br>> Always learning, experimenting, and occasionally overthinking.<br>> Big fan of trying things just to see if I can.
 
+🔭 Currently Working As: Generative AI Developer
+
+🌱 Currently learning: Generative AI | Data Analysis
+
+📫 Reach Me At: https://linkedin.com/in/https://www.linkedin.com/in/aayushichouhan
+
+⚡ About Me: I'm a curious human with too many interests and not enough hours in a day.
+
+🌎 Languages I know: English, Hindi.
+
+📍 Location: India
+
+> Building things with AI and turning random ideas into projects.<br>> Into music, dance, art, and pretty much anything creative.<br>> Always learning, experimenting, and occasionally overthinking.<br>> Big fan of trying things just to see if I can.
 
 ##   Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/1138844410130477166) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aayushichouhan) 
@@ -14,6 +26,10 @@ A developer by profession (and probably by obsession).<br>I'm a curious human wi
 
 ##   GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=AyushiChouhan14&theme=dark&no-frame=false&no-bg=true&margin-w=4)
+
+##   Achievements 
+
+🏆 SIH 2024 Winner
 
 ###  Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=AyushiChouhan14&limit=5&theme=dark&combine_all_yearly_contributions=true)
