@@ -1,5 +1,5 @@
 # Heyyaa!!! I'm Ayushi.
-A developer by profession (and probably by obsession).<br>I'm a curious human with too many interests and not enough hours in a day.<br>>Building things with AI and turning random ideas into projects.<br>>Into music, dance, art, and pretty much anything creative.<br>>Always learning, experimenting, and occasionally overthinking.<br>>Big fan of trying things just to see if I can.
+A developer by profession (and probably by obsession).<br>I'm a curious human with too many interests and not enough hours in a day.<br>> Building things with AI and turning random ideas into projects.<br>> Into music, dance, art, and pretty much anything creative.<br>> Always learning, experimenting, and occasionally overthinking.<br>> Big fan of trying things just to see if I can.
 
 
 ##   Socials:
